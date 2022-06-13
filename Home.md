@@ -10,7 +10,7 @@ Create `/usr/local/bin/myvpn_start`, which is simply a script that launches `ope
 The content of the script is the following. Replace `XXXX` with your own arguments:
 ```sh
 #!/bin/sh
-openfortivpn --cookie=- XXXX
+openfortivpn --cookie-on-stdin XXXX
 ```
 
 Create `/etc/sudoers.d/99-myvpn_start` with the following content to let the members of the `sudo` group run `myvpn_start` without providing any password:
